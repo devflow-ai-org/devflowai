@@ -1,0 +1,42 @@
+// Enterprise SCSS Mixins - DevFlowAI
+
+// --- Flexbox ---
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+// --- Media Queries ---
+@mixin mobile {
+  @media (max-width: 640px) { @content; }
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) { @content; }
+}
+
+@mixin desktop {
+  @media (min-width: 1025px) { @content; }
+}
+
+// --- Button Styling (Project Standard) ---
+@mixin primary-button {
+  border-radius: 12px;
+  transition: $transition-fast;
+  &:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+  }
+}

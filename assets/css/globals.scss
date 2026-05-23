@@ -1,0 +1,20 @@
+// DevFlowAI Main Styles Entry
+// Enterprise Reorganization
+
+// 1. CSS Frameworks
+@import "tailwindcss";
+
+// 2. Abstracts (Variables & Mixins)
+@import "variables";
+@import "mixins";
+
+// 3. Base Styles
+@import "base";
+
+// 4. Custom Global Styles
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}

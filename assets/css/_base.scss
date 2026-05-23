@@ -1,0 +1,27 @@
+// Enterprise SCSS Base Styles - DevFlowAI
+
+:root {
+  --background: #{$white};
+  --foreground: #{$zinc-950};
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #{$zinc-950};
+    --foreground: #{$zinc-50};
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: $font-sans;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Global resets or common utility classes can go here
+.container-full {
+  width: 100%;
+  height: 100%;
+}
